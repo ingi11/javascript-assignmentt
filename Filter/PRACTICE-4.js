@@ -12,4 +12,6 @@ const users = [
   { name: "Charlie", active: true }
 ];
 
+const results = users.filter(user => user.active==1);
+console.log(results)
 // Your code here

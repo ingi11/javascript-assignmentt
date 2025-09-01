@@ -9,3 +9,5 @@ const fruits = [
 ];
 
 // Your code here
+const object = fruits.find(fruit => fruit.name ==="banana");
+console.log(object);

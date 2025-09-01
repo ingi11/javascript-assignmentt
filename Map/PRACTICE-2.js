@@ -3,5 +3,9 @@
 // Expected output: ["10 USD", "20 USD", "30 USD"]
 
 const numbers = [10, 20, 30];
+const convert = numbers.map(con => con.toString()+ "usd"
+);
+console.log(convert);
 
-// Your code here
+
+// Your code here )

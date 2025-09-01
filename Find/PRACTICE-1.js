@@ -5,3 +5,5 @@
 const numbers = [5, 12, 8, 130, 44];
 
 // Your code here
+const find = numbers.find(num => num >20);
+console.log(find)

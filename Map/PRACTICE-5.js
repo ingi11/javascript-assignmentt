@@ -9,3 +9,9 @@ const products = [
 ];
 
 // Your code here
+
+const newArr = products.map((product )=> {
+  return `${product.name} : $ ${product.price}`
+}
+);
+console.log(newArr);

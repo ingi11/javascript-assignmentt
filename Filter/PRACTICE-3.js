@@ -4,4 +4,6 @@
 
 const fruits = ["apple", "banana", "cherry", "date", "kiwi"];
 
+const result = fruits.filter(fruit => fruit.length >5)
+console.log(result)
 // Your code here

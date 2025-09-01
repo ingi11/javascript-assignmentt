@@ -9,3 +9,5 @@ const products = [
 ];
 
 // Your code here
+const product = products.find(pr =>pr.price<800 && pr.stock>0);
+console.log(product);

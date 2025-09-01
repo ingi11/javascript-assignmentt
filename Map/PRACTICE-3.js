@@ -7,5 +7,7 @@ const users = [
   { name: "Bob", age: 30 },
   { name: "Charlie", age: 20 }
 ];
+const nameOnly = users.map(n => n.name);
+console.log(nameOnly)
 
 // Your code here

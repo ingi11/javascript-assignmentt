@@ -13,4 +13,11 @@ const users = [
   { name: "Charlie", active: false }
 ];
 
+users.forEach(user => {
+  user.active = true;
+  console.log(user);
+})
+
+
+
 // Your code here

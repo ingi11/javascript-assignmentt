@@ -3,5 +3,11 @@
 // Expected output: 100
 
 const numbers = [10, 20, 30, 40];
-
+let total =0;
 // Your code here
+numbers.forEach(num => {
+    total +=num;
+    });
+    console.log(total);
+
+ 

@@ -5,3 +5,6 @@
 const numbers = [1, 2, 3, 4];
 
 // Your code here
+numbers.forEach(num => {
+    console.log(num*2);
+});

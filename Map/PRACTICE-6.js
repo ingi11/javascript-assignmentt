@@ -7,4 +7,12 @@ const students = [
   { name: "Bob", scores: [70, 85, 95] }
 ];
 
+const average = students.map((student)=>
+{
+  const avg = student.scores.reduce((avg1,avg2) => avg1+ avg2 ,0);
+  return (avg/student.scores.length).toFixed(2);
+}
+);
+console.log(average)
+
 // Your code here

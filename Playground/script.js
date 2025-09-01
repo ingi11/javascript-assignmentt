@@ -48,21 +48,27 @@ function renderMovies(movies) {
 
   // 1. Get all TV Series only (Type = TV Series)
 
+filteredMovies = movies.filter(mv => mv.type === "TV Series");
 
   // 2. Get all movies longer then 120 minutes
   
-  
-  // 3. Get all movies with genre "Animation"
+  filteredMovies = movies.filter(mv => mv.duration >120 );
 
+  // 3. Get all movies with genre "Animation"
+  
+  filteredMovies = movies.filter (mv => mv.genres.includes("Animation"));
 
   // 4. Get all sci-fi movies with rating above 8.0
 
+filteredMovies = movies.filter(mv => mv.genres.includes("Sci-Fi") && mv.rating > 8.0);
 
   // 5. Get all movies made between 2010 and 2020
 
+  filteredMovies = movies.filter(mv => mv.year >= 2010 && mv.year <= 2020);
 
   // 6. Find all Animation movies after 2015 with rating > 8.0
 
+filteredMovies = movies.filter(mv => mv.genres.includes("Animation") && mv.year > 2015 && mv.rating > 8.0);
 
 
 

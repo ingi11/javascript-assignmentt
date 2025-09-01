@@ -5,3 +5,5 @@
 const ages = [12, 18, 25, 16];
 
 // Your code here
+const adult = ages.map(age => age>=18);
+console.log(adult);
